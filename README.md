@@ -1,51 +1,42 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,20,24&text=Zero&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=backend%20engineer%20%E2%80%A2%20anime%20enjoyer%20%E2%80%A2%20builder&descSize=18&descAlignY=60&animation=fadeIn" alt="header" width="100%"/>
+<img src="./assets/header.svg" alt="Zero" width="100%"/>
 
 <a href="https://github.com/zerothy">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF7EB6&center=true&vCenter=true&width=640&height=50&lines=Hi%2C+I'm+Zero+(%E3%83%BB%CF%89%E3%83%BB)%EF%BE%89;I+write+backend+code+in+Go+%26+Python;Spring+Boot+when+the+job+calls+for+it;Building+things+at+LITH;Currently+buffering...+%E2%8C%9B" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=FF7EB6&center=true&vCenter=true&width=620&height=50&lines=Hi!+I+am+Zero+(%E3%83%BB%CF%89%E3%83%BB)%EF%BE%89;I+build+the+stuff+behind+the+buttons;Go%2C+Python%2C+Spring+Boot;Jakarta%2C+Indonesia;one+more+commit...+then+sleep" alt="typing intro" />
 </a>
 
 <br/>
 
-![Profile views](https://komarev.com/ghpvc/?username=zerothy&label=visitors&color=ff7eb6&style=flat-square)
+![Visitors](https://komarev.com/ghpvc/?username=zerothy&label=visitors&color=ff7eb6&style=flat-square)
 ![Location](https://img.shields.io/badge/Jakarta-Indonesia-ff7eb6?style=flat-square&logo=googlemaps&logoColor=white)
-![Status](https://img.shields.io/badge/status-shipping-7ee787?style=flat-square)
 
 </div>
 
 ---
 
-### ✦ about me
+### ✦ who dis
 
-```go
-package main
+I make the parts of apps you never see: APIs, databases, the stuff that has to still work at 3am. Mostly Go and Python, with Spring Boot when Java comes knocking.
 
-type Zero struct {
-	Role     string
-	Loves    []string
-	Building []string
-	Studying string
-}
-
-func main() {
-	me := Zero{
-		Role:     "Backend / Fullstack Engineer",
-		Loves:    []string{"Go", "Python", "Java Spring Boot", "anime", "clean APIs"},
-		Building: []string{"LITH (tech agency)", "side projects, too many at once"},
-		Studying: "Computer Science @ Universitas Indonesia",
-	}
-	_ = me // ship it
-}
+```text
+╭─ STATUS ────────────────────────────────────╮
+│ Name    : Zero                              │
+│ Class   : Backend Mage (Go / Python / Java) │
+│ Level   : CS student @ Universitas Indonesia│
+│ HP      : 40%  (coffee-dependent)           │
+│ Quest   : finish a side project. any of them│
+╰─────────────────────────────────────────────╯
 ```
 
-- 🏢 Founder of **LITH**, a tech agency doing custom automation, AI integration and backend optimization for B2B clients in Indonesia
-- 🛠️ Backend first, but I can take a feature from database to UI
-- 🌸 Yes, I'll recommend you an anime. No, you can't stop me.
+- 🌙 Best code happens after midnight. So do the worst bugs.
+- 🧪 About five side projects open at any time. Finishing them is a separate skill, still leveling it.
+- 🍜 Runs on instant noodles, coffee, and "just one more episode".
+- 💬 Ask me about: backend stuff, half-built ideas, what to watch next.
 
 ---
 
-### ✦ tech stack
+### ✦ toolbox
 
 <div align="center">
 
@@ -55,12 +46,12 @@ func main() {
 
 ---
 
-### ✦ stats
+### ✦ the numbers
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=zerothy&show_icons=true&theme=radical&hide_border=true&count_private=true&rank_icon=github" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zerothy&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top languages" />
+<img height="180" src="./profile-summary-card-output/radical/3-stats.svg" alt="GitHub stats" />
+<img height="180" src="./profile-summary-card-output/radical/2-most-commit-language.svg" alt="Most used languages" />
 
 <br/>
 
@@ -92,8 +83,6 @@ func main() {
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joemathewrusli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joemathewrusli)
 [![Instagram](https://img.shields.io/badge/Instagram-imzeroth-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/imzeroth)
 
-<sub>Open to collabs, interesting projects, and anime recommendations. ヾ(＾∇＾)</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&customColorList=12,20,24&section=footer" alt="footer" width="100%"/>
+<sub>thanks for stopping by ✨</sub>
 
 </div>
